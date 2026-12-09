@@ -20,17 +20,18 @@ export default function AboutSection({ aboutRef }) {
 				viewport={{ once: true }}
 			>
 				{" "}
-				Hey! I'm{" "}
+				Hey! I'm a{" "}
 				<span className="text-blue-400 font-semibold">
-					Computer Science undergrad
+					Software Development Engineer at Philips
 				</span>{" "}
-				who loves building cool stuff with code.
-				<br /> From{" "}
+				who loves building scalable, impactful products with code.
+				<br /> Currently engineering{" "}
+				<span className="text-blue-400 font-semibold">Sensei</span>, an
+				end-to-end quoting platform for medical equipment, and passionate about{" "}
 				<span className="text-blue-400 font-semibold">
 					full-stack web apps
 				</span>{" "}
-				to <span className="text-blue-400 font-semibold">AI-powered tools</span>
-				, I enjoy mixing creativity with tech.{" "}
+				and <span className="text-blue-400 font-semibold">AI-powered tools</span>.{" "}
 			</motion.p>{" "}
 			<motion.p
 				className="leading-relaxed text-gray-400 max-w-3xl"
@@ -40,16 +41,15 @@ export default function AboutSection({ aboutRef }) {
 				viewport={{ once: true }}
 			>
 				{" "}
-				I've worked with{" "}
+				I've worked across{" "}
 				<span className="text-blue-400 font-semibold">
-					{" "}
-					MERN, NextJS, and Flask{" "}
-				</span>{" "}
-				, and even got invited to showcase my projects at{" "}
+					React, TypeScript, Next.js, Node.js, AWS, and Flask
+				</span>
+				, and was invited to showcase my project at the{" "}
 				<span className="text-blue-400 font-semibold">Buildspace SF Expo</span>.
 				I'm a{" "}
 				<span className="text-blue-400 font-semibold">hackathon finalist</span>{" "}
-				at SIH'23, Temethon'25, CodeFest'24, and more.{" "}
+				at SIH'23, Temethon'25, CodeFest'24, OssomeHacks'23, and App-a-thon'24.{" "}
 			</motion.p>{" "}
 			<motion.div
 				className="leading-relaxed text-gray-400 max-w-3xl"
@@ -72,8 +72,9 @@ export default function AboutSection({ aboutRef }) {
 						{" "}
 						Frameworks & Libraries:{" "}
 						<span className="text-blue-400 font-semibold">
-							React.js, Next.js, Node.js, Express.js, Flask, Tailwind, Prisma,
-							Three.js
+							Spring Boot, React.js, Next.js, Node.js, Express.js, Flask,
+							Tailwind, Prisma, Three.js, OAuth, JWT, Pandas, MoviePy, CUDA,
+							YOLO, Figma, Framer
 						</span>
 					</li>
 					<li>
@@ -85,14 +86,14 @@ export default function AboutSection({ aboutRef }) {
 					<li>
 						Tools & Cloud:{" "}
 						<span className="text-blue-400 font-semibold">
-							Docker, Terraform, Firebase, AWS, Vercel, Render, OAuth, JWT,
-							YOLO, CUDA, MoviePy
+							AWS, Azure, Docker, Kubernetes, Terraform, Firebase, Vercel,
+							Render, Power Apps, Power Automate, PowerBI, Adobe eSign
 						</span>
 					</li>
 					<li>
 						Human Languages:{" "}
 						<span className="text-blue-400 font-semibold">
-							Hindi, English, French(Intermediate)
+							Hindi, English, French (Intermediate)
 						</span>
 					</li>
 				</ul>

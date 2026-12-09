@@ -9,9 +9,9 @@ export default function ExperienceCard({
 	return (
 		<div className="group relative border border-gray-800 p-4 rounded-lg hover:border-blue-500 transition-all duration-300 transform hover:-translate-y-1">
 			<div className="flex flex-col  justify-center  mb-4">
-				<div className="flex justify-between items-center mb-2">
+				<div className="flex justify-between items-start sm:items-center gap-4 mb-2">
 					<h3 className="text-xl font-semibold text-white">{role}</h3>
-					<span className="text-gray-500">{period}</span>
+					<span className="text-gray-500 shrink-0 text-sm sm:text-base">{period}</span>
 				</div>
 
 				<p className="text-blue-400">{company}</p>

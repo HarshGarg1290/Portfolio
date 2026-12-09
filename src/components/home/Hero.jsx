@@ -10,7 +10,7 @@ export default function Hero() {
 	const [isDeleting, setIsDeleting] = useState(false);
 	const [phraseIndex, setPhraseIndex] = useState(0);
 
-	const phrases = ["Full Stack Developer", "Jaipur, India"];
+	const phrases = ["SDE @ Philips", "Full Stack Developer", "Chennai, India"];
 	const typingSpeed = 50;
 	const deletingSpeed = 50;
 	const pauseDelay = 2000;
@@ -128,10 +128,10 @@ export default function Hero() {
 				animate={{ opacity: 1 }}
 				transition={{ delay: 0.4 }}
 			>
-				I'm a full-stack developer who blends logic with creativity to build
-				seamless, scalable, and innovative digital experiences. I thrive on
-				pushing boundaries in web development, AI, and IoT, solving complex
-				problems with smart solutions.<br/> When I'm not coding, I'm gaming, watching
+				I'm a Software Development Engineer at Philips who blends logic with
+				creativity to build seamless, scalable, and innovative digital
+				experiences. I thrive on pushing boundaries in web development, AI, and
+				IoT, solving complex problems with smart solutions.<br/> When I'm not coding, I'm gaming, watching
 				anime, or lost in a good book because even developers need a great
 				story.
 				<br /> Let's build something awesome, functional, impactful, and fun!

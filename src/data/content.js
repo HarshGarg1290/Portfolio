@@ -32,21 +32,41 @@ export const navItems = [
 
 export const experiences = [
 	{
-		company: "Blooming",
-		role: "Full-Stack Intern",
-		period: "Nov'24 - Mar'25",
+		company: "Philips · Chennai, India",
+		role: "Software Development Engineer (SDE)",
+		period: "Jan'26 - Present",
 		description: [
-			"Developed and deployed a full-stack e-commerce website with an admin panel.",
-			"Led the entire development lifecycle, ensuring scalability and seamless UX.",
-			"Optimized performance and security, successfully transitioning the business online.",
+			"Engineering Sensei, an end-to-end quoting platform that lets Philips sales teams turn hospital requirements (scanners and medical equipment) into customer-ready quotes and CFDs.",
+			"Built a multi-level manager approval workflow and integrated Adobe eSign for customer signatures, cutting quote turnaround time by 20%.",
+			"Automated manual business processes by designing and deploying Power Automate flows within the first two months.",
 		],
-		tech: ["MERN", "Next.js", "AWS", "Tailwind", "PostgreSQL"],
+		tech: [
+			"React",
+			"TypeScript",
+			"AWS",
+			"Power Apps",
+			"Power Automate",
+			"Adobe eSign",
+			"Git",
+		],
+		link: "",
+	},
+	{
+		company: "blooMinG · Jaipur, India",
+		role: "Full Stack Developer Intern",
+		period: "Nov'24 - Feb'25",
+		description: [
+			"Led the full development lifecycle of an e-commerce platform with a robust admin panel, from planning to deployment, enabling the business to transition to a digital storefront.",
+			"Implemented caching and rate-limiting on API endpoints, improving server response time by 40% and cutting security incidents to 0 in production.",
+			"Ensured scalability, security, and a smooth user experience across devices using React, Node.js, Express.js, and MongoDB.",
+		],
+		tech: ["React", "Node.js", "Express.js", "MongoDB", "Next.js", "AWS", "Tailwind"],
 		link: "",
 	},
 	{
 		company: "Buildspace",
 		role: "Product Developer",
-		period: "Jun'24 - Aug'25",
+		period: "Jun'24 - Aug'24",
 		description: [
 			"Built an AI-powered system with YOLOv5 and MoviePy to auto-generate cinematic Valorant montages from gameplay footage.",
 			"Invited to the Buildspace San Francisco Expo (Aug ’24) to present as one of the standout projects in the global cohort.",
@@ -60,16 +80,17 @@ export const projects = [
 	{
 		title: "Homiee",
 		description:
-			"Developed an AI-driven platform that recommends flatmates, rentals, and local services with high predictive accuracy. Integrated a Gradient Boosting model into a Flask–Next.js architecture to enable real-time compatibility scoring across 28 lifestyle metrics. Designed and deployed a scalable, mobile-responsive interface with advanced filtering options via Vercel and Railway.",
+			"Developed an AI-driven platform to help users settle in new cities by finding housing, flatmates, and communities. Integrated a Gradient Boosting ML model for real-time compatibility scoring (92.9% R² precision) into a Flask–Next.js architecture with a scalable, mobile-responsive interface deployed on Vercel and Railway.",
 		tech: [
 			"Next.js",
 			"Express.js",
 			"Prisma",
 			"PostgreSQL",
 			"Tailwind CSS",
-			"Machine Learning",
-			"Flask",
+			"Scikit-learn",
+			"Python",
 			"Railway",
+			"Vercel",
 		],
 		link: "https://homiee-five.vercel.app/",
 		image: "/homiee.png",
@@ -94,15 +115,16 @@ export const projects = [
 	{
 		title: "EcoBin",
 		description:
-			"Designed an IoT-based system for automated waste sorting into biodegradable, recyclable, and non-recyclable categories. Developed a web app for residents, a driver dashboard, and a municipal monitoring system with real-time tracking.",
+			"Built an IoT-enabled smart waste management system with auto-sorting bins (ESP32-CAM + YOLOv11), achieving 60% higher segregation efficiency. Designed user, municipal, and driver dashboards with Next.js, Node.js, PostgreSQL, and MapBox for pickup requests, fleet management, and optimized routes.",
 		tech: [
 			"ESP32-CAM",
+			"YOLOv11",
 			"Python",
 			"Next.js",
 			"Node.js",
 			"MapBox API",
 			"PostgreSQL",
-			"Typescript",
+			"TypeScript",
 		],
 		link: "https://github.com/aakashahpl/vimsicles",
 		image: "/ecobin.jpg",
@@ -110,8 +132,8 @@ export const projects = [
 	{
 		title: "Mr. Montage - AI-Powered Valorant Montage",
 		description:
-			"Developed an AI tool to generate Valorant montages using a YOLO-based object detection model trained on a custom dataset. Integrated a Flask-based web interface for user interaction. The tool automates the process of creating cinematic montages from gameplay footage, enhancing the gaming experience.",
-		tech: ["YOLO", "Python", "Flask", "MoviePy", "CUDA"],
+			"Created an AI pipeline (YOLOv5 + CUDA + Flask) to auto-detect highlights from gameplay recordings and generate cinematic montages, cutting editing time by 70%. Invited to present at Buildspace Expo, San Francisco.",
+		tech: ["YOLOv5", "Python", "Scikit-learn", "Flask", "MoviePy", "CUDA"],
 		link: "https://github.com/HarshGarg1290/Mr.Montage",
 		image: "/mr.montage.png",
 	},
